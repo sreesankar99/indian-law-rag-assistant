@@ -2,6 +2,8 @@
 
 **[🚀 Try the Live Demo Here](https://indian-law-rag-assistant-ftsi.vercel.app)**
 
+![Indian Law Assistant Screenshot](indian-law-app.png)
+
 ## 1. What is this project?
 This is a web application that helps ordinary Indian citizens understand the law in plain language. Users can ask questions in natural language (or by voice) in English, Hindi, or Malayalam. The application retrieves the exact legal sections from the **Bharatiya Nyaya Sanhita (BNS)** and the **Constitution of India**, and generates a simplified answer.
 
